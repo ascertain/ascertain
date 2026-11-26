@@ -74,6 +74,11 @@
 
 ---
 
+### 🏆 Trophies
+[![trophy](https://github-profile-trophy.vercel.app/?username=ascertain&theme=tokyonight&no-frame=true&no-bg=true&column=6)](https://github.com/ryo-ma/github-profile-trophy)
+
+---
+
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=ascertain&color=blueviolet&style=flat-square&label=Profile+Views" />
 </p>
